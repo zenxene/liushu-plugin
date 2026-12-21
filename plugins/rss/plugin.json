@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "rss",
+  "name": "RSS 源目录",
+  "type": "source.catalog.rss",
+  "version": "1.0.0",
+  "description": "流枢官方 RSS 源目录插件：收录 718 个公开 RSS / Atom / JSON Feed 源，按 16 个 OPML 合集分组。纯数据插件，不执行代码。",
+  "min_app_version": "1.0.0",
+  "license": "MIT",
+  "auth": "none",
+  "risk_notice": null,
+  "entry": {
+    "catalog": "data/feeds.json",
+    "opml_dir": "opml",
+    "checksums": "opml/SHA256SUMS.txt",
+    "packs": {
+      "top200": { "label": "精选 Top 200", "file": "liushu-rss-top200.opml" },
+      "all": { "label": "完整合集", "file": "liushu-rss-all.opml" },
+      "blogs": { "label": "中文独立博客", "file": "liushu-rss-blogs.opml" },
+      "communities": { "label": "技术社区", "file": "liushu-rss-communities.opml" },
+      "security": { "label": "安全", "file": "liushu-rss-security.opml" },
+      "tech-media": { "label": "科技媒体", "file": "liushu-rss-tech-media.opml" },
+      "weeklies": { "label": "技术周刊", "file": "liushu-rss-weeklies.opml" },
+      "ai": { "label": "人工智能", "file": "liushu-rss-ai.opml" },
+      "videos": { "label": "视频频道", "file": "liushu-rss-videos.opml" },
+      "podcasts": { "label": "播客", "file": "liushu-rss-podcasts.opml" },
+      "news": { "label": "新鲜新闻", "file": "liushu-rss-news.opml" },
+      "research": { "label": "科研与科学", "file": "liushu-rss-research.opml" },
+      "chinese": { "label": "中文内容", "file": "liushu-rss-chinese.opml" },
+      "engineering": { "label": "工程与技术", "file": "liushu-rss-engineering.opml" },
+      "company-tech": { "label": "大厂技术", "file": "liushu-rss-company-tech.opml" },
+      "wechat": { "label": "微信公众号", "file": "liushu-rss-wechat.opml" }
+    }
+  }
+}

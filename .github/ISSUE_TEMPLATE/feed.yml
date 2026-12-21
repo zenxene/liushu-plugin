@@ -1,0 +1,59 @@
+name: 推荐 RSS 源
+description: 向 liushu-plugin 的 RSS 源目录推荐一个公开 RSS、Atom 或 JSON Feed。
+title: "[Feed]: "
+labels: [feed-request]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: 源名称
+    validations:
+      required: true
+  - type: input
+    id: feed_url
+    attributes:
+      label: Feed 地址
+      placeholder: https://example.com/feed.xml
+    validations:
+      required: true
+  - type: input
+    id: site_url
+    attributes:
+      label: 网站地址
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: bundle
+    attributes:
+      label: 最合适的合集
+      options:
+        - 精选 Top 200
+        - 中文独立博客
+        - 视频频道
+        - 播客
+        - 新鲜新闻
+        - 科研与科学
+        - 工程与技术
+        - 中文内容
+        - 只加入完整合集
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得订阅？
+      description: 请说明编辑质量、领域专长与近期更新情况。
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 这是公开 Feed 地址，不是普通网站首页。
+          required: true
+        - label: 我已确认该地址当前至少含有一条内容。
+          required: true
+        - label: 我已搜索过 plugins/rss/data/feeds.json，确认没有重复。
+          required: true

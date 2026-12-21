@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://liushu.local/schema/plugin.schema.json",
+  "title": "Liushu plugin manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "type",
+    "version",
+    "description",
+    "min_app_version",
+    "license",
+    "auth",
+    "risk_notice",
+    "entry"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "type": { "enum": ["source.catalog.rss"] },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "description": { "type": "string", "minLength": 1 },
+    "min_app_version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "license": { "type": "string", "minLength": 1 },
+    "auth": { "type": "string", "minLength": 1 },
+    "risk_notice": {
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["summary", "terms", "credentials", "scope"],
+          "additionalProperties": false,
+          "properties": {
+            "summary": { "type": "string", "minLength": 1 },
+            "terms": { "type": "string", "minLength": 1 },
+            "credentials": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+            "scope": { "type": "string", "minLength": 1 }
+          }
+        }
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "required": ["catalog", "opml_dir", "checksums", "packs"],
+      "additionalProperties": false,
+      "properties": {
+        "catalog": { "type": "string", "minLength": 1 },
+        "opml_dir": { "type": "string", "minLength": 1 },
+        "checksums": { "type": "string", "minLength": 1 },
+        "packs": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "object",
+            "required": ["label", "file"],
+            "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "file": { "type": "string", "pattern": "^[A-Za-z0-9._-]+\\.opml$" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

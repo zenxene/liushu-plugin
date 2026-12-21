@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "repository": "liushu-plugin",
+  "plugins": [
+    {
+      "id": "rss",
+      "name": "RSS 源目录",
+      "type": "source.catalog.rss",
+      "version": "1.0.0",
+      "min_app_version": "1.0.0",
+      "manifest": "plugins/rss/plugin.json",
+      "path": "plugins/rss",
+      "risk_notice": null,
+      "files": {
+        "plugins/rss/plugin.json": "f9d5741795aefb6c4d8898d873ba0c26c3de6ffc847b8f45dd5ab36329620097",
+        "plugins/rss/data/feeds.json": "65382090e96e3f3d5eea096295e34bc9b546ff923cb3db6ee3a146e047c67299",
+        "plugins/rss/opml/SHA256SUMS.txt": "1392b2bb3d2f2c5fa731855b2ac0e398634b2f21e5e0af5313ce06076f5793d2",
+        "plugins/rss/opml/liushu-rss-ai.opml": "e361ac499391733502e7ac9bbe1a3613818747b067cf9b14a88ef2d54c1d3940",
+        "plugins/rss/opml/liushu-rss-all.opml": "470e35ccd8ac5efeb52da142216d067ade09533f9d00e8e267652c91b45fdd83",
+        "plugins/rss/opml/liushu-rss-blogs.opml": "fd3db24857ccc3c152db7f844da09ac3b1e50284a35d1506b511555a393803b1",
+        "plugins/rss/opml/liushu-rss-chinese.opml": "fd83497bcdd9ae6158ce7fcabcb8efe91c20d0825846d45c98471b35e0f6643b",
+        "plugins/rss/opml/liushu-rss-communities.opml": "4e16331b30713d5c3f7bd62abd0432d3b5b45b07ae3276e628cac4da7cecf453",
+        "plugins/rss/opml/liushu-rss-company-tech.opml": "d00b1f78654c2bfc81cfbd3c9feb294fcbfe71789135f142f6a692f675b3d234",
+        "plugins/rss/opml/liushu-rss-engineering.opml": "1b39693cb61303fed46744675f619972fb22ac3475ff7e496ded6b917460131d",
+        "plugins/rss/opml/liushu-rss-news.opml": "791deb8021e36870d1986d0bb05d717dc762f4a0591245295762054236abed7e",
+        "plugins/rss/opml/liushu-rss-podcasts.opml": "54e3950e1d73dc5469106acc18a4a7e6892d5f634db2fc6c9a5b8b79cfa4edc6",
+        "plugins/rss/opml/liushu-rss-research.opml": "638f1f6d3f6a8e1f6d88ee004bc38da2329cbbdd5e382a930410fe8da42c8d4b",
+        "plugins/rss/opml/liushu-rss-security.opml": "3d21b9a2971b3fe3bb2916d3406b2f29b54a93cb0df0356bd84c70af16a3fbe3",
+        "plugins/rss/opml/liushu-rss-tech-media.opml": "591e28e52c6b1cd26ba6d789da72a3ad431d799e693090ce8c5abed15f31ba07",
+        "plugins/rss/opml/liushu-rss-top200.opml": "3641f19de5c3b3eaa8ea084a0d627888a943fb09d65cf1928efad930892524b3",
+        "plugins/rss/opml/liushu-rss-videos.opml": "1eb5efd0487317270d830789ffb463a1722baa5b8efe97c3774e85a99141e5b4",
+        "plugins/rss/opml/liushu-rss-wechat.opml": "a06af948721a45e6c38b59d5f9374dce7e7fce92df10f9698d320b93f2e2ce68",
+        "plugins/rss/opml/liushu-rss-weeklies.opml": "6ec7e939430c0f7f6b9dac8bb9fd09b0cc23d178fc9960ae472192a1c7adfc75"
+      }
+    }
+  ]
+}
